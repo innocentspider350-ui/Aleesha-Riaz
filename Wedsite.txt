@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleesha Riaz - Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Aleesha Riaz</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Welcome to my Professional Portfolio</h2>
+            <p>19-year-old student from Lodhran, Pakistan.</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>My name is <strong>Aleesha Riaz</strong>. I am 19 years old and currently living in Lodhran. I am dedicated to academic excellence and building a professional career in [Insert Your Major/Interest]. This website serves as a record of my professional journey and projects.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-light">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>Web Development (HTML/CSS)</li>
+                <li>Data Management</li>
+                <li>Digital Research</li>
+                <li>Microsoft Office Suite</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>I am always looking for new learning opportunities. Feel free to contact me at:</p>
+            <p><strong>Email:</strong> aleesha.riaz@email.com</p>
+            <p><strong>Location:</strong> Lodhran, Punjab, Pakistan</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Aleesha Riaz. All rights reserved.</p>
+    </footer>
+</body>
+</html>
